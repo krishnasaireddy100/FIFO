@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/subba/Desktop/sem 5/fifo/fifo.v,1796880833,verilog,,C:/Users/subba/Desktop/sem 5/fifo/mem.v,,fifo,,,../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/subba/Desktop/sem 5/fifo/fifo/fifo.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/subba/Desktop/sem 5/fifo/fifo_tb.v,1796882726,verilog,,,,tb,,,../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/subba/Desktop/sem 5/fifo/mem.v,1796817552,verilog,,C:/Users/subba/Desktop/sem 5/fifo/read.v,,memory,,,../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/subba/Desktop/sem 5/fifo/read.v,1796882091,verilog,,C:/Users/subba/Desktop/sem 5/fifo/write.v,,read,,,../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/subba/Desktop/sem 5/fifo/write.v,1796882089,verilog,,C:/Users/subba/Desktop/sem 5/fifo/fifo_tb.v,,write,,,../../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

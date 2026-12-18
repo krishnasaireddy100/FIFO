@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+Fatal: Data mismatch: expected 00000000, got ffffffff at time 165000
+Time: 165100 ps  Iteration: 0  Process: /tb/Always57_9  Scope: tb  File: C:/Users/subba/Desktop/sem 5/fifo/fifo_tb.v Line: 69
+$finish called at time : 165100 ps
